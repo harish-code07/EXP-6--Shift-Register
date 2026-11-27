@@ -21,7 +21,9 @@ Serial output: sout = Q[3]   (the bit about to be shifted out)
 
 ## Design / RTL Program
 
+
 Testbench Program
+
 
 
 
@@ -83,6 +85,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
+<img width="1920" height="1080" alt="Screenshot (113)" src="https://github.com/user-attachments/assets/73623918-5507-47ad-9dc7-9e60cc64c4c2" />
 
 
 ## Viva-Voce Questions
